@@ -52,8 +52,6 @@ Wyniki należy zmienić po rozmowach o rzeczywistych zachowaniach. Nie zakładaj
 Przeprowadź 5–10 krótkich wywiadów z osobami z jednego kontekstu. Najpierw zbierz opowieść o ostatnim epizodzie, dopiero potem pokaż prototyp. Porównaj trzy hipotezy: dobór do nastroju, odkrywanie nowego utworu o znanym brzmieniu i szybki wybór na trening.
 
 ## [RISKS]
-
-- „Ktokolwiek” nie jest segmentem, do którego można skutecznie dotrzeć ani dla którego można zaprojektować jeden przepływ.
 - Nie wiadomo, czy brak pamięci tytułów jest głównym problemem, czy tylko elementem szerszego odkrywania muzyki.
 - Jedna sytuacja treningowa nie uprawnia do uogólnienia na wszystkich użytkowników.
 - Aplikacja jest po angielsku, planowany rynek globalny, a polskie piosenki nie są uwzględnione; brak potwierdzenia, że testerzy odpowiadają temu rynkowi.
