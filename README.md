@@ -12,5 +12,3 @@ Zestaw czterech analiz przygotowanych w ramach metodyki SaaS Architect & Busines
 ## Status
 
 Pomysł jest na etapie walidacji. Przed rozpoczęciem budowy warto potwierdzić problem i gotowość klientów do zapłaty w rozmowach z potencjalnymi użytkownikami.
-
-**Następny krok:** analiza JTBD (`job-to-be-done`), aby sprawdzić, jaki konkretny rezultat użytkownicy chcą osiągnąć i w jakich sytuacjach szukają rozwiązania.
