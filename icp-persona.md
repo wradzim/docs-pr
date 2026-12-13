@@ -4,8 +4,7 @@
 
 ## Wstępny ICP
 
-**Kto:** osoba regularnie słuchająca muzyki, która chce odkryć nowy utwór pasujący do bieżącego nastroju lub sytuacji, ale nie zawsze potrafi wskazać tytuł czy gatunek. Użytkowniczka opisuje grupę szeroko („ktokolwiek”), dlatego ICP trzeba zawęzić przed dalszą budową.
-
+**Kto:** osoba regularnie słuchająca muzyki, która chce odkryć nowy utwór pasujący do bieżącego nastroju lub sytuacji, ale nie zawsze potrafi wskazać tytuł czy gatunek.
 **Potrzeba:** opisać, co czuje lub czego potrzebuje; opcjonalnie podać artystę; dostać jedną propozycję i móc doprecyzować brzmienie suwakami.
 
 **Obecne obejście:** ręczne szukanie playlist, które mogą nie pasować w całości; czasem powrót do znanej „comfort playlist”. Konkretna sytuacja testowa dotyczyła szybkiego utworu na krótki trening.
