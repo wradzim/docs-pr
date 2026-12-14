@@ -1,5 +1,7 @@
 # AI Music Profiler — analizy SaaS
 
+AI Music Profiler ma dobierać utwór do tego, co użytkownik czuje lub czego potrzebuje. Użytkownik może opcjonalnie wskazać artystę, edytować suwaki cech muzycznych (np. energy, tempo, danceability, loudness) i dostać jeden utwór, a później szukać podobnych. W dalszym planie jest otwarcie lub zapis utworu na Spotify.
+
 Zestaw czterech analiz przygotowanych w ramach metodyki SaaS Architect & Business Auditor dla pomysłu AI Music Profiler. Wnioski należy traktować jako hipotezy do walidacji, a nie potwierdzone dane rynkowe.
 
 | Plik | Zakres |
