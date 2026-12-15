@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title description">
+  <title id="title">Plansza design systemu AI Music Profiler</title>
+  <desc id="description">Paleta ciemnego interfejsu z zielonym akcentem, typografia Figtree, skala odstępów, suwak oraz układ głównego ekranu aplikacji.</desc>
+  <defs>
+    <style>
+      .sans { font-family: Figtree, "Segoe UI", Arial, sans-serif; }
+      .white { fill: #fff; }
+      .muted { fill: #b3b3b3; }
+      .small { font-size: 15px; }
+      .label { font-size: 13px; font-weight: 700; letter-spacing: 1.2px; }
+    </style>
+  </defs>
+  <rect width="1200" height="900" fill="#121212"/>
+  <text x="64" y="67" class="sans white" font-size="15" font-weight="700" letter-spacing="3">AI MUSIC PROFILER</text>
+  <text x="64" y="119" class="sans white" font-size="38" font-weight="800">Design system</text>
+  <text x="64" y="151" class="sans muted" font-size="17">Ciemne UI · Figtree · zielony akcent</text>
+
+  <text x="64" y="207" class="sans white label">KOLORY</text>
+  <g class="sans">
+    <rect x="64" y="226" width="166" height="88" rx="10" fill="#121212" stroke="#3b3b3b"/>
+    <text x="78" y="255" class="white small" font-weight="700">Background</text>
+    <text x="78" y="290" class="muted small">#121212</text>
+    <rect x="244" y="226" width="166" height="88" rx="10" fill="#181818" stroke="#3b3b3b"/>
+    <text x="258" y="255" class="white small" font-weight="700">Card</text>
+    <text x="258" y="290" class="muted small">#181818</text>
+    <rect x="424" y="226" width="166" height="88" rx="10" fill="#282828" stroke="#444"/>
+    <text x="438" y="255" class="white small" font-weight="700">Surface</text>
+    <text x="438" y="290" class="muted small">#282828</text>
+    <rect x="604" y="226" width="166" height="88" rx="10" fill="#1DB954"/>
+    <text x="618" y="255" fill="#000" font-size="15" font-weight="700">Primary</text>
+    <text x="618" y="290" fill="#102c19" font-size="15">#1DB954</text>
+    <rect x="784" y="226" width="166" height="88" rx="10" fill="#fff"/>
+    <text x="798" y="255" fill="#121212" font-size="15" font-weight="700">Foreground</text>
+    <text x="798" y="290" fill="#555" font-size="15">#FFFFFF</text>
+    <rect x="964" y="226" width="172" height="88" rx="10" fill="#b3b3b3"/>
+    <text x="978" y="255" fill="#121212" font-size="15" font-weight="700">Muted text</text>
+    <text x="978" y="290" fill="#333" font-size="15">#B3B3B3</text>
+  </g>
+
+  <text x="64" y="365" class="sans white label">TYPOGRAFIA · FIGTREE</text>
+  <rect x="64" y="384" width="500" height="185" rx="12" fill="#181818"/>
+  <text x="88" y="428" class="sans muted small">Regular 400 · tekst pomocniczy · 14 px</text>
+  <text x="88" y="470" class="sans white" font-size="23" font-weight="500">Medium 500 · etykiety i kontrolki</text>
+  <text x="88" y="514" class="sans white" font-size="27" font-weight="700">Bold 700 · nagłówki sekcji</text>
+  <text x="88" y="551" class="sans white" font-size="35" font-weight="800">ExtraBold 800</text>
+
+  <text x="600" y="365" class="sans white label">ODSTĘPY · RYTM 4 PX</text>
+  <rect x="600" y="384" width="536" height="185" rx="12" fill="#181818"/>
+  <g class="sans">
+    <text x="624" y="421" class="muted small">4</text><rect x="660" y="407" width="4" height="20" rx="2" fill="#1DB954"/>
+    <text x="624" y="453" class="muted small">8</text><rect x="660" y="439" width="8" height="20" rx="2" fill="#1DB954"/>
+    <text x="624" y="485" class="muted small">16</text><rect x="660" y="471" width="16" height="20" rx="2" fill="#1DB954"/>
+    <text x="624" y="517" class="muted small">24</text><rect x="660" y="503" width="24" height="20" rx="2" fill="#1DB954"/>
+    <text x="624" y="549" class="muted small">32</text><rect x="660" y="535" width="32" height="20" rx="2" fill="#1DB954"/>
+    <text x="728" y="421" class="white small">Paddings paneli: 20 px</text>
+    <text x="728" y="453" class="white small">Odstęp między panelami: 24 px</text>
+    <text x="728" y="485" class="white small">Promień bazowy: 8 px</text>
+    <text x="728" y="517" class="white small">Layout: max-width ok. 1152 px</text>
+  </g>
+
+  <text x="64" y="620" class="sans white label">KONTROLKI I HIERARCHIA</text>
+  <rect x="64" y="641" width="500" height="197" rx="12" fill="#181818"/>
+  <text x="88" y="677" class="sans white small" font-weight="700">Energia</text>
+  <text x="503" y="677" class="sans muted small">0.72</text>
+  <rect x="88" y="696" width="424" height="4" rx="2" fill="#282828"/>
+  <rect x="88" y="696" width="305" height="4" rx="2" fill="#1DB954"/>
+  <circle cx="393" cy="698" r="8" fill="#fff"/>
+  <rect x="88" y="731" width="188" height="44" rx="22" fill="#1DB954"/>
+  <text x="182" y="758" class="sans" fill="#000" font-size="15" font-weight="700" text-anchor="middle">Search Database</text>
+  <rect x="291" y="731" width="220" height="44" rx="22" fill="none" stroke="#b3b3b3"/>
+  <text x="401" y="758" class="sans white" font-size="14" font-weight="700" text-anchor="middle">Save to Liked Songs</text>
+  <text x="88" y="812" class="sans muted" font-size="13">Suwak 4 px / thumb 14 px · focus ring w kolorze primary</text>
+
+  <text x="600" y="620" class="sans white label">GŁÓWNY EKRAN · DESKTOP</text>
+  <rect x="600" y="641" width="536" height="197" rx="12" fill="#181818"/>
+  <rect x="620" y="658" width="496" height="31" rx="7" fill="#121212"/>
+  <circle cx="638" cy="674" r="8" fill="#1DB954"/>
+  <text x="654" y="679" class="sans white" font-size="12" font-weight="700">AI Music Profiler</text>
+  <rect x="1018" y="665" width="83" height="17" rx="9" fill="#282828"/>
+  <rect x="620" y="700" width="239" height="116" rx="8" fill="#282828"/>
+  <rect x="873" y="700" width="243" height="116" rx="8" fill="#282828"/>
+  <text x="638" y="724" class="sans white" font-size="13" font-weight="700">Mood Interpreter</text>
+  <rect x="638" y="740" width="155" height="22" rx="7" fill="#181818"/>
+  <rect x="714" y="775" width="127" height="25" rx="13" fill="#1DB954"/>
+  <text x="638" y="800" class="sans muted" font-size="11">Chat</text>
+  <text x="891" y="724" class="sans white" font-size="13" font-weight="700">Manual Parameters</text>
+  <rect x="891" y="742" width="207" height="4" rx="2" fill="#1DB954"/>
+  <rect x="891" y="758" width="207" height="4" rx="2" fill="#282828"/>
+  <rect x="891" y="774" width="207" height="4" rx="2" fill="#282828"/>
+  <text x="891" y="804" class="sans muted" font-size="11">Na mobile panele jeden pod drugim</text>
+</svg>
